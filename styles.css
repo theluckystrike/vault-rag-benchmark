@@ -1,0 +1,118 @@
+.vrb-modal {
+	max-width: 920px;
+}
+
+.vrb-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: flex-end;
+	margin-bottom: 14px;
+}
+
+.vrb-field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.vrb-actions {
+	display: flex;
+	gap: 8px;
+	margin-left: auto;
+}
+
+.vrb-kpi-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+	gap: 10px;
+	margin-bottom: 14px;
+}
+
+.vrb-kpi-card {
+	background-color: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	padding: 10px;
+}
+
+.vrb-kpi-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.vrb-kpi-value {
+	font-size: var(--font-ui-large);
+	font-weight: var(--font-semibold);
+	color: var(--text-normal);
+}
+
+.vrb-section-title {
+	margin-top: 14px;
+	margin-bottom: 8px;
+}
+
+.vrb-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: var(--font-ui-small);
+	margin-bottom: 12px;
+}
+
+.vrb-table th,
+.vrb-table td {
+	border: 1px solid var(--background-modifier-border);
+	padding: 6px 8px;
+	text-align: left;
+}
+
+.vrb-band {
+	font-weight: var(--font-medium);
+}
+
+.vrb-band-over-budget,
+.vrb-band-oversized-chunk {
+	color: var(--text-error);
+}
+
+.vrb-band-optimal {
+	color: var(--text-success);
+}
+
+.vrb-orphan-list {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.vrb-orphan-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 8px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+}
+
+.vrb-orphan-path {
+	flex: 1;
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+}
+
+.vrb-pill {
+	font-size: var(--font-ui-smaller);
+	padding: 2px 6px;
+	border-radius: var(--radius-s);
+	background-color: var(--background-secondary);
+	color: var(--text-muted);
+}
+
+.vrb-kind-orphan {
+	color: var(--text-error);
+}
+
+.vrb-empty {
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+}

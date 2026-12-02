@@ -1,0 +1,20 @@
+{
+	"id": "vault-rag-benchmark",
+	"name": "Vault RAG Benchmark",
+	"version": "1.0.0",
+	"changes": [],
+	"tip": "Run Open RAG benchmark workbench from the command palette to test chunk strategies, inspect token budgets, and audit orphan notes.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Vault RAG Benchmark is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "vault-graph-rag",
+			"name": "Vault Graph RAG",
+			"blurb": "Explore multi-hop graph neighborhoods and assemble token-budgeted context packs from linked notes."
+		},
+		{
+			"id": "vault-rag-chunker",
+			"name": "Vault RAG Chunker",
+			"blurb": "Split long Markdown notes into heading-aware chunks with metadata headers for retrieval pipelines."
+		}
+	]
+}
