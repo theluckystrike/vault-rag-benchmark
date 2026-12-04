@@ -1,3 +1,8 @@
+
+export const TIER2_CUTOFF_MS = Date.parse('2026-12-04T00:00:00Z');
+export const PRO_SPONSOR_CHECKOUT_URL_V2 = 'https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565';
+export const PRO_MONTHLY_CHECKOUT_URL_V2 = 'https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690564&frequency=recurring';
+
 // GitHub Sponsors as the Pro check, host-free (fetch is injected as HttpClient).
 //  - Sign in: OAuth device flow. POST https://github.com/login/device/code, then poll
 //    POST https://github.com/login/oauth/access_token. GitHub answers 200 with an "error" field
@@ -83,7 +88,7 @@ export const COPY_TAG = 'all';
 
 /**
  * The NoteMods one-time tier: $29 once, lifetime Pro (tier_id 690565 of theluckystrike).
- * Runtime entitlement threshold remains one_time_usd: 15 so founding $15 sponsors retain Pro forever.
+ * Runtime entitlement threshold remains one_time_usd: 15 so founding $29 sponsors retain Pro forever.
  * The profile URL shows multiple one-time tiers, so the Sponsor button opens this tier directly,
  * in the same form as the notemods.com /pro/ links.
  */

@@ -1,11 +1,11 @@
 {
-	"id": "vault-rag-benchmark",
-	"name": "Vault RAG Benchmark",
-	"version": "1.0.0",
-	"minAppVersion": "1.13.4",
-	"description": "Local retrieval and chunking benchmarker for your vault with BM25 recall scoring, token budget heatmaps, orphan audits, and MCP eval export.",
-	"author": "Michael Lip",
-	"authorUrl": "https://github.com/theluckystrike",
-	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
-	"isDesktopOnly": false
+  "id": "vault-rag-benchmark",
+  "name": "Vault RAG Benchmark",
+  "version": "1.0.1",
+  "minAppVersion": "1.13.4",
+  "description": "Local retrieval and chunking benchmarker for your vault with BM25 recall scoring, token budget heatmaps, orphan audits, and MCP eval export.",
+  "author": "Michael Lip",
+  "authorUrl": "https://github.com/theluckystrike",
+  "fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+  "isDesktopOnly": false
 }
